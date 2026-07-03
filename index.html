@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <div id="app">
+            <script type="text/javascript">
+                // Seleccionar el elemento div con el id "app"
+                const app = document.getElementById('app');
+
+                // Crear un elemento H1
+                const header = document.createElement('h1');
+
+                // Crear un nuevo nodo de texto para el elemento H1
+                const text = 'Develop. Preview. Ship 🛡️';
+                const headerContent = document.createTextNode(text);
+
+                // Agregar el nodo de texto al elemento H1
+                header.appendChild(headerContent);
+
+                // Colocar el elemento H1 dentro del div con id "app"
+                app.appendChild(header);
+            </script>
+        </div>
+    </body>
+</html>
